@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base
+  title="Weekly Signal Newsletter"
+  description="One email per week. The most important tech signal for builders and founders — no filler, no fluff."
+>
+  <div class="max-w-xl mx-auto px-6 py-24 text-center">
+    <p class="text-cyan-400 font-semibold text-sm uppercase tracking-widest mb-4">Weekly Signal</p>
+    <h1 class="text-4xl font-extrabold mb-4">One Email. One Signal.</h1>
+    <p class="text-gray-400 mb-10">
+      Every week we send one insight about AI tools, SaaS trends, or dev productivity that's worth acting on. No sponsor bloat. No filler. Unsubscribe anytime.
+    </p>
+    <form class="flex flex-col sm:flex-row gap-3 justify-center" action="#" method="post">
+      <input
+        type="email"
+        name="email"
+        placeholder="you@example.com"
+        required
+        class="bg-gray-800 border border-gray-700 text-gray-100 rounded-lg px-4 py-3 flex-1 focus:outline-none focus:border-cyan-500"
+      />
+      <button
+        type="submit"
+        class="bg-cyan-500 text-gray-950 px-6 py-3 rounded-lg font-semibold hover:bg-cyan-400 transition whitespace-nowrap"
+      >
+        Subscribe Free
+      </button>
+    </form>
+    <p class="text-gray-600 text-xs mt-4">No spam. Unsubscribe anytime.</p>
+
+    <div class="mt-16 grid grid-cols-3 gap-6 text-center">
+      <div>
+        <div class="text-3xl font-extrabold text-cyan-400">1k+</div>
+        <div class="text-gray-500 text-sm mt-1">Subscribers</div>
+      </div>
+      <div>
+        <div class="text-3xl font-extrabold text-cyan-400">52+</div>
+        <div class="text-gray-500 text-sm mt-1">Issues published</div>
+      </div>
+      <div>
+        <div class="text-3xl font-extrabold text-cyan-400">48%</div>
+        <div class="text-gray-500 text-sm mt-1">Open rate</div>
+      </div>
+    </div>
+  </div>
+</Base>
